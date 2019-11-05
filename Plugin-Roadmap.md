@@ -38,7 +38,7 @@ Key extensions needed for an open source e-commerce solution are currently being
 
 ### Version 1.x
 
-Our intention is to have an early December version 1.0.0 release and this is the proposed roadmap.
+Our intention is to have an early December version 1.0.0-alpha1 release and this is the proposed roadmap.
 
 * 1.0.0-alpha1 - Remove user data tracking options, Jetpack, WC service integrations etc
 * 1.0.0-beta1 through beta3 - begin identifying and implementing/fixing key extensions like payment gateways, shipping, etc
