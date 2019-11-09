@@ -1,16 +1,3 @@
-# Classic Commerce 
-Is a fork of WooCommerce 3.5.3 and a ClassicPress-user community-led project. This roadmap might be adjusted periodically to remain aligned with user needs and desires.
-
-## It’s very important to note that:
-
-Classic Commerce is not an official ClassicPress project; it has been driven by ClassicPress users as an independent project.
-
-Version 1.x of Classic Commerce is compatible with ClassicPress 1.x and will be fully backward compatible with WooCommerce 3.5.3. We won’t introduce any changes or features that would cause plugins or themes to break. We are also making changes that won’t break your shop if you decide to use this on WordPress 4.9.x.
-
-## Why Classic Commerce?
-
-Just like ClassicPress Version 1.x, one of the goals of Classic Commerce is remove the use of Gutenberg blocks in the e-shop plus the requirement to use Jetpack.
-
 ## What have we been doing in the past few months?
 
 For ClassicPress to grow and remain competitive in the market, we have noticed that there is a need to have an e-commerce solution tailored for it. With the new direction of the block editor, we can not foretell what the other e-commerce solutions will do, or how they would interact, or even if they would work with ClassicPress.
